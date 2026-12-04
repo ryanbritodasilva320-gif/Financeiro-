@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Meu Controle Financeiro",
+    "slug": "meu-controle-financeiro",
+    "version": "0.1.0",
+    "scheme": "controlefinanceiro",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#070B09",
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.ryan.meucontrolefinanceiro",
+      "adaptiveIcon": { "backgroundColor": "#070B09" }
+    },
+    "experiments": { "typedRoutes": true }
+  }
+}
